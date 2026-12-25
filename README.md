@@ -49,6 +49,8 @@ Hi, I’m KK! 👋 I build AI-native products — LLM applications, RAG pipeline
 
 ## 🌐 Projects
 
+- [Don't feed the bot](https://k-kaundal.github.io/k-kaundal/dont-feed-the-bot/): A free browser game about prompt injection. Spot the trap before the bot reads it.
+- [AI engineering kits on Gumroad](https://kaundalkk.gumroad.com): Tested Python starters for RAG, agents, evals and LLM security.
 - [forgelearn.dev](https://forgelearn.dev): Hands-on, project-shaped learning platform for developers, with AI guiding each build.
 - [secureenv.in](https://secureenv.in): Secrets & environment-variable security for teams — stop leaking credentials through `.env` files and commits.
 - [roastmyprod.com](https://roastmyprod.com): Unfiltered AI critique of your product or landing page — positioning, copy, UX and conversion gaps.
